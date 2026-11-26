@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RN Fashion House | Bespoke Nigerian &amp; Modern Luxury Fashion — Ibadan</title>
+  <meta name="description" content="RN Fashion House is a top-grade Nigerian fashion house in Ibadan, Oyo State creating bespoke Agbada, Ankara, Aso Oke, Suits, Bridal, and Owambe wears for men and women.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("rn_fashion_theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Header & Always-Visible Navigation + Theme Toggle -->
+  <header class="site-header">
+    <div class="container header-top">
+      <a href="#home" class="brand" aria-label="RN Fashion House Home">
+        <span class="brand-monogram" aria-hidden="true">RN</span>
+        <span class="brand-text">
+          <span class="brand-name">RN FASHION HOUSE</span>
+          <span class="brand-city">IBADAN, OYO STATE, NIGERIA</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="Switch between Light and Dark mode"
+        aria-pressed="false"
+      >
+        <span class="theme-opt theme-opt-light">&#9728;&#65039; Light</span>
+        <span class="theme-sep" aria-hidden="true">/</span>
+        <span class="theme-opt theme-opt-dark">&#127769; Dark</span>
+      </button>
+    </div>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <div class="container nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">TOP-GRADE NIGERIAN FASHION HOUSE &bull; IBADAN, OYO STATE</p>
+          <h1>Timeless Nigerian Craftsmanship. Modern Luxury Style.</h1>
+          <p class="hero-lead">
+            Premium Agbada, Ankara, Aso Oke, Suits, Bridal, and Owambe wears tailored to perfection for men and women in Ibadan and across Nigeria.
+          </p>
+
+          <div class="cta-group">
+            <a
+              href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Order on WhatsApp
+            </a>
+
+            <a
+              href="mailto:naomiblessing001@gmail.com"
+              class="btn btn-secondary"
+            >
+              Email Us: naomiblessing001@gmail.com
+            </a>
+          </div>
+
+          <div class="hero-secondary-action">
+            <a href="#appointment" class="btn btn-outline-link">
+              Book Appointment for Measurement &rarr;
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Atelier highlights">
+            <div class="metric-item">
+              <span class="metric-value">IBADAN, OYO STATE</span>
+              <span class="metric-label">Nigeria Atelier</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">09079927222</span>
+              <span class="metric-label">Direct WhatsApp Orders</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">MALE &amp; FEMALE</span>
+              <span class="metric-label">Bespoke &amp; Ready-to-Wear</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img
+              src="https://images.unsplash.com/photo-1788035962563-3e4b9d84b12f?auto=format&fit=crop&w=900&q=80"
+              alt="Nigerian luxury Aso Oke gown and Gele tailored by RN Fashion House"
+              class="hero-photo"
+            >
+            <div class="hero-photo-badge">
+              <span>IBADAN LUXURY ATELIER</span>
+              <strong>Bespoke Craftsmanship</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div class="about-heading-col">
+          <p class="eyebrow">ABOUT RN FASHION HOUSE</p>
+          <h2>Heritage Craftsmanship Meets Modern Luxury</h2>
+        </div>
+        <div class="about-body-col">
+          <p class="about-statement">
+            RN Fashion House is a top-grade Nigerian fashion house in Ibadan, Oyo State creating premium Agbada, Ankara, Aso Oke, Suits, Bridal and Owambe wears for men and women. We combine traditional Nigerian craftsmanship with modern luxury style.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <h3>Precision Fit</h3>
+              <p>Cut to your exact measurements for sharp confidence on every occasion.</p>
+            </div>
+            <div class="pillar">
+              <h3>Authentic Nigerian Fabrics</h3>
+              <p>Handpicked Aso Oke, vibrant Ankara prints, luxury lace, and suiting wool.</p>
+            </div>
+            <div class="pillar">
+              <h3>Men &amp; Women Couture</h3>
+              <p>From grand Agbada and Suits to Bridal and show-stopping Owambe outfits.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">SERVICES &amp; PRICES</p>
+          <h2>Signature Tailoring &amp; Transparent Rates</h2>
+          <p class="section-subtitle">
+            Choose your outfit style or styling session below and order directly on WhatsApp or by Email.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01 &bull; MEN'S COUTURE</span>
+            <h3>Bespoke Agbada &amp; Suits (Men)</h3>
+            <p>Hand-embroidered grand Agbada sets and tailored executive suits crafted for men of distinction.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;80,000</span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">02 &bull; WOMEN'S COUTURE</span>
+            <h3>Ankara &amp; Aso Oke Dresses (Women)</h3>
+            <p>Sculpted silhouettes blending vibrant Ankara prints and authentic woven Aso Oke with refined finishing.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;65,000</span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">03 &bull; LUXURY CEREMONIAL</span>
+            <h3>Bridal &amp; Owambe Outfits</h3>
+            <p>Show-stopping custom bridal gowns, traditional engagement attire, and opulent Owambe ensembles.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;120,000</span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">04 &bull; SIGNATURE PIECES</span>
+            <h3>Ready-to-Wear Collection</h3>
+            <p>Classy, well-fitted Nigerian and contemporary outfits ready for immediate pickup or delivery.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;35,000</span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">05 &bull; GROUP &amp; EVENTS</span>
+            <h3>Aso Ebi Bulk Orders</h3>
+            <p>Coordinated luxury tailoring for weddings, birthdays, and family celebrations with uniform excellence.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;45,000 <small>per person</small></span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">06 &bull; PERSONAL STYLING</span>
+            <h3>Fashion Consultation &amp; Styling</h3>
+            <p>One-on-one fabric curation, wardrobe planning, and event styling tailored to your stature.</p>
+            <div class="service-footer">
+              <span class="service-price">&#8358;15,000</span>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta-bar">
+          <a
+            href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Order on WhatsApp (09079927222)
+          </a>
+          <a
+            href="mailto:naomiblessing001@gmail.com"
+            class="btn btn-secondary"
+          >
+            Email for Custom Quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Gallery Section (Real Photos Only) -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">OUTFIT GALLERY</p>
+          <h2>6 Signature Nigerian &amp; Modern Outfits</h2>
+          <p class="section-subtitle">
+            Browse real looks crafted for men and women in Ibadan and across Nigeria. Tap any outfit to order on WhatsApp.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- 1. Agbada for men -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1788035963223-06abb95a1289?auto=format&fit=crop&w=900&q=80"
+                alt="Nigerian man wearing embroidered Agbada and Fila cap"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Agbada</h3>
+              <p class="gallery-price">&#8358;80,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Ankara Gown for women -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1628144029346-8a98676311b6?auto=format&fit=crop&w=900&q=80"
+                alt="Woman wearing vibrant tailored Ankara Gown"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Ankara Gown</h3>
+              <p class="gallery-price">&#8358;65,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Modern Suit -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.pexels.com/photos/2955375/pexels-photo-2955375.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Confident Black man wearing tailored black premium suit"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Suit</h3>
+              <p class="gallery-price">&#8358;80,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Aso Oke -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1788035962563-3e4b9d84b12f?auto=format&fit=crop&w=900&q=80"
+                alt="Nigerian woman wearing custom Aso Oke outfit and sculpted Gele"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Aso Oke</h3>
+              <p class="gallery-price">&#8358;65,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Bridal Dress -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.pexels.com/photos/11743365/pexels-photo-11743365.jpeg?auto=compress&cs=tinysrgb&w=900"
+                alt="Smiling Black African bride wearing luxury white lace wedding gown and veil"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Bridal Dress</h3>
+              <p class="gallery-price">&#8358;120,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Owambe Style -->
+          <article class="gallery-card">
+            <div class="gallery-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1687052034884-391a9e5ea8dd?auto=format&fit=crop&w=900&q=80"
+                alt="Nigerian woman in glamorous Owambe celebration dress and coral beads"
+                loading="lazy"
+              >
+            </div>
+            <div class="gallery-info">
+              <h3>Owambe Style</h3>
+              <p class="gallery-price">&#8358;120,000</p>
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta-bar">
+          <a
+            href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Order Any Outfit on WhatsApp
+          </a>
+          <a
+            href="mailto:naomiblessing001@gmail.com"
+            class="btn btn-secondary"
+          >
+            Email Your Style Inspiration
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact & Measurement Appointment Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">CONTACT &amp; BOOKINGS</p>
+          <h2>Order Now or Book a Measurement</h2>
+          <p class="section-subtitle">
+            Contact RN Fashion House directly on WhatsApp or Email, or schedule your fitting appointment in Ibadan.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-card">
+            <h3>Direct Contact</h3>
+            <p class="contact-intro">
+              Tap either button below on your phone or laptop to chat with us immediately or send an email order.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="detail-label">LOCATION</span>
+                <span class="detail-value">Ibadan, Oyo State, Nigeria</span>
+              </li>
+              <li>
+                <span class="detail-label">WHATSAPP</span>
+                <a
+                  href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="detail-link"
+                >
+                  09079927222
+                </a>
+              </li>
+              <li>
+                <span class="detail-label">EMAIL</span>
+                <a
+                  href="mailto:naomiblessing001@gmail.com"
+                  class="detail-link"
+                >
+                  naomiblessing001@gmail.com
+                </a>
+              </li>
+            </ul>
+
+            <div class="contact-cta-stack">
+              <a
+                href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-block"
+              >
+                Order on WhatsApp (09079927222)
+              </a>
+
+              <a
+                href="mailto:naomiblessing001@gmail.com"
+                class="btn btn-secondary btn-block"
+              >
+                Email: naomiblessing001@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div id="appointment" class="appointment-card">
+            <h3>Book Appointment for Measurement</h3>
+            <p class="contact-intro">
+              Select your outfit and preferred measurement date in Ibadan. Submitting opens your booking in WhatsApp.
+            </p>
+
+            <form id="measurement-form" class="appointment-form">
+              <div class="form-row">
+                <label for="client-name">Full Name</label>
+                <input type="text" id="client-name" name="name" placeholder="Enter your full name" required>
+              </div>
+
+              <div class="form-row">
+                <label for="client-phone">Phone / WhatsApp Number</label>
+                <input type="tel" id="client-phone" name="phone" placeholder="e.g. 09079927222" required>
+              </div>
+
+              <div class="form-row">
+                <label for="service-select">Outfit / Service</label>
+                <select id="service-select" name="service" required>
+                  <option value="Bespoke Agbada & Suits (Men) - ₦80,000">Bespoke Agbada &amp; Suits (Men) — &#8358;80,000</option>
+                  <option value="Ankara & Aso Oke Dresses (Women) - ₦65,000">Ankara &amp; Aso Oke Dresses (Women) — &#8358;65,000</option>
+                  <option value="Bridal & Owambe Outfits - ₦120,000">Bridal &amp; Owambe Outfits — &#8358;120,000</option>
+                  <option value="Ready-to-Wear Collection - ₦35,000">Ready-to-Wear Collection — &#8358;35,000</option>
+                  <option value="Aso Ebi Bulk Orders - ₦45,000 per person">Aso Ebi Bulk Orders — &#8358;45,000 per person</option>
+                  <option value="Fashion Consultation & Styling - ₦15,000">Fashion Consultation &amp; Styling — &#8358;15,000</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="visit-date">Preferred Measurement Date</label>
+                <input type="date" id="visit-date" name="date" required>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Confirm Measurement on WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram" aria-hidden="true">RN</span>
+        <div>
+          <p class="footer-title">RN FASHION HOUSE</p>
+          <p class="footer-sub">Bespoke Nigerian &amp; Modern Luxury Fashion &bull; Ibadan, Oyo State, Nigeria</p>
+        </div>
+      </div>
+
+      <div class="footer-actions">
+        <a
+          href="https://wa.me/2349079927222?text=Hello%20RN%20Fashion%20House!%20I%20want%20to%20order"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Order on WhatsApp: 09079927222
+        </a>
+
+        <a
+          href="mailto:naomiblessing001@gmail.com"
+          class="btn btn-secondary"
+        >
+          Email: naomiblessing001@gmail.com
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 RN Fashion House - Ibadan, Oyo State, Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById("theme-toggle");
+
+      function updateThemeButton(theme) {
+        if (!toggle) return;
+        toggle.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+      }
+
+      var currentTheme = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      updateThemeButton(currentTheme);
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          var nextTheme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          root.setAttribute("data-theme", nextTheme);
+          updateThemeButton(nextTheme);
+          try {
+            localStorage.setItem("rn_fashion_theme", nextTheme);
+          } catch (e) {}
+        });
+      }
+
+      var form = document.getElementById("measurement-form");
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = document.getElementById("client-name").value.trim();
+          var phone = document.getElementById("client-phone").value.trim();
+          var service = document.getElementById("service-select").value;
+          var date = document.getElementById("visit-date").value;
+
+          var message =
+            "Hello RN Fashion House! I want to book an appointment for measurement." +
+            "\nName: " + name +
+            "\nPhone: " + phone +
+            "\nService: " + service +
+            "\nPreferred Date: " + date;
+
+          var whatsappUrl = "https://wa.me/2349079927222?text=" + encodeURIComponent(message);
+          window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
